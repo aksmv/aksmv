@@ -21,8 +21,20 @@ I built **[CricQuest](https://cricquest.games/)**, a six-ball cricket trivia gam
 | Project | What it does | How I built it |
 | :--- | :--- | :--- |
 | **[CricQuest](https://cricquest.games/)** | Daily cricket challenges, player suggestions and leaderboards | React and FastAPI serve each round. I cache questions in memory and read scores directly from PostgreSQL to keep rankings current. |
+| **Panchayat Holdings** · In development | Explore AI data center cooling from a server rack down to a GPU chip | I’m building an interactive JavaScript and SVG model that compares coolant channel designs. Adjusting GPU workloads and cooling assumptions shows how estimated annual electricity use changes. |
 | **[Emergency AI Coordinator](https://emergency-ai-coordinator.onrender.com/)** | Extracts incident details and drafts response plans for five emergency categories | The API uses TF-IDF and cosine similarity to retrieve relevant procedures before generating a draft. High and critical reports can trigger Telegram alerts. |
-| **MediBook** · In development | Patients book appointments and doctors manage schedules | I’m building separate React dashboards with a teammate, using Django REST Framework, JWT authentication and PostgreSQL. |
+| **[MediBook](https://github.com/aksmv/doctor-appointment-platform)** · In development | Patients book appointments and doctors manage schedules | I’m building separate React dashboards with a teammate, using Django REST Framework, JWT authentication and PostgreSQL. |
+
+## More projects
+
+- **[Armaan Art](https://github.com/aksmv/ArtbaseED)** — An art storefront with Razorpay checkout, commission requests and a studio dashboard for managing artwork and orders.
+- **[Snip](https://github.com/aksmv/URL-Shortner)** — A URL shortener with custom links and a React dashboard that breaks down clicks by referrer, browser and device.
+- **[Blood Donation Network](https://github.com/aksmv/blood-donation-network)** — An early frontend prototype for connecting people who need blood with suitable donors.
+
+### Learning projects
+
+[ML Sprint](https://github.com/aksmv/ml-internship-sprint) · Exploratory data analysis and baseline modeling  
+[Calculator](https://github.com/aksmv/calculator-) · A simple calculator
 
 ## Tools I use
 
